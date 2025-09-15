@@ -1,0 +1,27 @@
+algoritmo "Meu Primeiro Programa"
+
+
+   /* 
+   Abaixo está representádoo as váriaveis utilizada no programa para semrem adicionada as equações.
+   */
+
+
+   dia, diaga, mes, ano, total_de_dias: inteiro
+
+inicio
+
+   escreval("Digite a quantiade de dias: ")
+   leia(diaga)
+   
+
+   anos <- dias div 365
+   meses <- dias mod 365
+
+   meses <- dias_restantes div 30
+   dias <- dias_restantes mod 30
+
+
+   escreval("Valor digitado = ", dias)
+   escreval("Correspondência = ", anos, " anos, ", meses, " meses e ", dias, " dias")
+
+fimalgoritmo
